@@ -1,1 +1,1 @@
-# Inshight-Stream
+# Insight-stream-Project
